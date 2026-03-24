@@ -1,0 +1,44 @@
+{
+  "name": "resto-image-upload-pipeline",
+  "version": "1.0.0",
+  "description": "Image upload, resize, and CDN pipeline for product images",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.32.6",
+    "aws-sdk": "^2.1490.0",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1",
+    "supertest": "^6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/app.js"
+    ]
+  },
+  "keywords": [
+    "image-upload",
+    "resize",
+    "cdn",
+    "ecommerce",
+    "express"
+  ],
+  "author": "Resto AI Platform",
+  "license": "MIT"
+}
